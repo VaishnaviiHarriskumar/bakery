@@ -1,0 +1,206 @@
+body {
+    font-family: League spartan;
+    background-color: #fff7ef;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar (Sticky Note Style) */
+.sticky-note-navbar {
+    background-color: #d29567;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    padding: 10px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.sticky-note-navbar .navbar-brand img {
+    height: 50px;
+}
+
+.sticky-note-navbar .nav-link {
+    color: black !important;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+.sticky-note-navbar .form-control {
+    border-radius: 20px;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Navbar */
+.navbar {
+    background-color: #d69e68;
+    font-family: League spartan;
+}
+
+
+.navbar .nav-link {
+    font-weight: bold;
+    color: black !important;
+}
+
+.navbar .nav-link:hover {
+    text-decoration: underline;
+}
+
+.search-box {
+    border-radius: 20px;
+    border: none;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.wish {
+    color: #000;
+}
+
+.bags {
+    color: #000;
+}
+
+.login-btn {
+    border-radius: 20px;
+    font-weight: bold;
+    background-color: #f8c537;
+    border: none;
+}
+
+.header-text {
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.order-summary img {
+    border-radius: 10px;
+    height: 450px;
+    width: 500px;
+}
+
+.order-summary h5 {
+    font-size: 30px;
+}
+
+.order-summary p {
+    font-size: 25px;
+}
+
+.new h5 {
+    font-size: 30px;
+}
+
+.new h6 {
+    font-size: 25px;
+}
+
+.timeline {
+    position: relative;
+    margin-left: 30px;
+    border-left: 3px solid #e5a76e;
+    padding-left: 20px;
+}
+
+.timeline-step {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.timeline-step::before {
+    content: "";
+    position: absolute;
+    left: -33px;
+    top: 5px;
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border: 3px solid #e5a76e;
+    border-radius: 50%;
+}
+
+.timeline-step.active::before {
+    background-color: #e5a76e;
+}
+
+.map-img {
+    border-radius: 10px;
+    width: 100%;
+}
+
+/* ===== Footer Styling ===== */
+footer {
+    background-color: #f6e4b6;
+    /* creamy yellow */
+
+    /* replace with your own */
+    background-repeat: repeat;
+    background-size: contain;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+new col-md-3 mb-4 {
+    background-color: #f6e4b6;
+}
+
+footer h3 {
+    color: #141313;
+    font-family: cursive;
+    font-weight: bold;
+}
+
+footer p {
+    color: #0c0c0c;
+    font-style: italic;
+    font-size: 20px;
+}
+
+footer h5 {
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #000;
+    font-size: 25px;
+    font-weight: bolder;
+}
+
+footer h6 {
+    font-size: 25px;
+}
+
+footer ul li {
+    margin-bottom: 8px;
+    font-size: 20px;
+
+}
+
+footer ul li a {
+    text-decoration: none;
+    color: #000;
+    transition: color 0.3s;
+}
+
+footer ul li a:hover {
+    color: #f08c3d;
+    /* orange hover */
+}
+
+.footer-social a {
+    font-size: 20px;
+    margin-right: 12px;
+    color: #000;
+    transition: color 0.3s;
+}
+
+.footer-social a:hover {
+    color: #f08c3d;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    font-size: 14px;
+    color: #333;
+    margin-top: 20px;
+    padding-top: 15px;
+    text-align: center;
+}

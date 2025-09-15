@@ -1,0 +1,264 @@
+body {
+    font-family: League spartan;
+    background-color: #fff7ef;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar (Sticky Note Style) */
+.sticky-note-navbar {
+    background-color: #d29567;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    padding: 10px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.sticky-note-navbar .navbar-brand img {
+    height: 50px;
+}
+
+.sticky-note-navbar .nav-link {
+    color: black !important;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+.sticky-note-navbar .form-control {
+    border-radius: 20px;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Navbar */
+.navbar {
+    background-color: #d69e68;
+    font-family: League spartan;
+}
+
+
+.navbar .nav-link {
+    font-weight: bold;
+    color: black !important;
+}
+
+.navbar .nav-link:hover {
+    text-decoration: underline;
+}
+
+.search-box {
+    border-radius: 20px;
+    border: none;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.wish {
+    color: #000;
+}
+
+.bags {
+    color: #000;
+}
+
+.login-btn {
+    border-radius: 20px;
+    font-weight: bold;
+    background-color: #f8c537;
+    border: none;
+    height: 50px;
+    width: 200px;
+}
+
+/* Hero Section */
+.carousel-item {
+    height: 600px;
+}
+
+.carousel-item img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+.hero-text {
+    background: #b8e2eb;
+    padding: 40px;
+    max-width: 400px;
+    clip-path: polygon(0 0, 100% 0, 100% 70%, 50% 100%, 0 70%);
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+}
+
+.hero-texts {
+    background: #b8e2eb;
+    padding: 40px;
+    max-width: 400px;
+    clip-path: polygon(0 0, 100% 0, 100% 70%, 50% 100%, 0 70%);
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+}
+
+.explore-btn {
+    background-color: #f8c537;
+    border-radius: 20px;
+    font-weight: bold;
+    border: none;
+    padding: 10px 25px;
+    margin-left: 30px;
+}
+
+.feature-card {
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 30px;
+    width: 200px;
+    text-align: center;
+    margin-left: 100px;
+
+}
+
+.h5 {
+    font-size: 30px;
+    color: #d69e68;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.feature-icon {
+    font-size: 40px;
+    color: #d07b2c;
+    margin-bottom: 15px;
+}
+
+
+h2 {
+    color: #d07b2c;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.testimonial-card {
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    padding: 25px;
+    background: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    gap: 100px;
+}
+
+.testimonial-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.testimonial-text {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.testimonial-name {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #d96c1b;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.arrow-btn {
+    font-size: 2rem;
+    color: #000;
+    cursor: pointer;
+    margin-left: 15px;
+}
+
+/* ===== Footer Styling ===== */
+footer {
+    background-color: #f6e4b6;
+    /* creamy yellow */
+
+    /* replace with your own */
+    background-repeat: repeat;
+    background-size: contain;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+new col-md-3 mb-4 {
+    background-color: #f6e4b6;
+}
+
+footer h3 {
+    color: #141313;
+    font-family: cursive;
+    font-weight: bold;
+}
+
+footer p {
+    color: #0c0c0c;
+    font-style: italic;
+    font-size: 20px;
+}
+
+footer h5 {
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #000;
+    font-size: 25px;
+    font-weight: bolder;
+}
+
+footer h6 {
+    font-size: 25px;
+}
+
+footer ul li {
+    margin-bottom: 8px;
+    font-size: 20px;
+
+}
+
+footer ul li a {
+    text-decoration: none;
+    color: #000;
+    transition: color 0.3s;
+}
+
+footer ul li a:hover {
+    color: #f08c3d;
+    /* orange hover */
+}
+
+.footer-social a {
+    font-size: 20px;
+    margin-right: 12px;
+    color: #000;
+    transition: color 0.3s;
+}
+
+.footer-social a:hover {
+    color: #f08c3d;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    font-size: 14px;
+    color: #333;
+    margin-top: 20px;
+    padding-top: 15px;
+    text-align: center;
+}
